@@ -1,6 +1,6 @@
 cask "stedding" do
-  version "0.7.4"
-  sha256 "3351550de2addda8ab9143c9f5413e245a8e68d5ad6a94caae7eacf9887374ce"
+  version "0.7.5"
+  sha256 "2442809da3e0cbb1e89db5fce6571f054080ae0556bf1695bab6d77c5ef2c292"
 
   url "https://github.com/ysalitrynskyi/stedding-browser/releases/download/v#{version}/Stedding-#{version}-arm64.dmg"
   name "Stedding"
